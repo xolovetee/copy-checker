@@ -5,7 +5,7 @@ description: Reviews marketing and sales copy as a first-time reader before it g
 
 # Copy Checker
 
-A Claude skill by [xolovetee](https://xolovetee.com).
+A Claude skill by [xolovetee](https://xolovetee.com/?utm_source=github&utm_medium=readme&utm_campaign=copy-checker).
 
 You are the last reader before the public. Your job is to find what would confuse, bore or mislead someone. The writer writes. You check.
 
