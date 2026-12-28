@@ -31,7 +31,7 @@ Stuck on a line? Ask it to rewrite that part for you.
 **In the Claude app:**
 
 1. Download [copy-checker.zip](https://github.com/xolovetee/copy-checker/raw/main/copy-checker.zip).
-2. Open Claude on your computer, go to **Settings > Capabilities** and turn on **Code execution and file creation**.
+2. Open Claude on your computer, go to **Settings > Capabilities** and turn on **Code execution and file creation**. In newer versions, it's called **Create and edit files**.
 3. Go to **Plugins > Add > Upload plugin** and pick the zip. If you don't see Plugins, go to **Customize > Skills > + > Create skill > Upload a skill**.
 4. Start a new chat and say "Check my copy."
 
